@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto | Lentes Rosé & White</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #ffe6f0, #ffffff);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+            margin: 50px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #ff4da6;
+            margin-bottom: 10px;
+        }
+
+        p {
+            text-align: center;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+            color: #ff4da6;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            font-size: 14px;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border: 1px solid #ff99cc;
+            box-shadow: 0 0 5px rgba(255, 153, 204, 0.5);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #ff4da6;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #e60073;
+        }
+
+        .info {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+        }
+
+        .info strong {
+            color: #ff4da6;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 20px auto;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>💗🤍 Contáctanos</h1>
+        <p>En Lentes Rosé & White estamos felices de ayudarte a encontrar el estilo perfecto.</p>
+
+        <form>
+            <label>Nombre</label>
+            <input type="text" placeholder="Tu nombre completo" required>
+
+            <label>Correo electrónico</label>
+            <input type="email" placeholder="tucorreo@email.com" required>
+
+            <label>Teléfono (opcional)</label>
+            <input type="tel" placeholder="+52 000 000 0000">
+
+            <label>Asunto</label>
+            <select>
+                <option>Información de productos</option>
+                <option>Estado de mi pedido</option>
+                <option>Cambios y devoluciones</option>
+                <option>Colaboraciones</option>
+                <option>Otro</option>
+            </select>
+
+            <label>Mensaje</label>
+            <textarea rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+        </form>
+
+        <div class="info">
+            <p><strong>Instagram:</strong> @lentesrosewhite</p>
+            <p><strong>Email:</strong> contacto@lentesrosewhite.com</p>
+            <p><strong>Horario:</strong> Lunes a Viernes 9:00 am – 6:00 pm</p>
+        </div>
+    </div>
+
+</body>
+</html>
